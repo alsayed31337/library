@@ -1,0 +1,32 @@
+- [ ] cryptocurrency.php
+    - [ ] XMR (Monero)
+    - [ ] SAL (Salvium)
+- [ ] cryptography.php
+    - [ ] Base64
+- [X] env.php
+    - [X] Production / Development Environment
+        - [X] Development
+            - [X] Error Reporting
+        - [X] Both
+            - [X] Strict Typing
+    - [X] Database Information
+        - [X] Username
+        - [X] Password
+        - [X] Name
+        - [X] Hostname
+        - [X] Port
+        - [X] Path
+    - [X] JWT Password
+- [ ] security.php
+    - [ ] JWT (Full rfc7518)
+        - [X] HS256
+- [ ] sql.php
+    - [ ] Mysql
+    - [ ] Sqlite3
+- [ ] testing.php
+    - [ ] Testing functions
+- [ ] validator.php
+    - [ ] Phone number
+    - [ ] Email
+    - [ ] Username
+    - [ ] Password

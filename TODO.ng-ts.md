@@ -1,0 +1,4 @@
+- [ ] lazyloader.ts
+    - [X] CSS
+    - [X] JS
+    - [ ] Components
